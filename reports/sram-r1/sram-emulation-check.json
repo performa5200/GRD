@@ -1,0 +1,104 @@
+[
+  {
+    "scenario": "sram_normal_aligned",
+    "pass_": true,
+    "sram_exec_insns": 1811,
+    "rom_row_exec_insns": 0,
+    "sram_table_reads": 128,
+    "events": [
+      "sem_obtain",
+      "sram_enter",
+      "sram_exit",
+      "sem_release"
+    ],
+    "gate_restored": "0x9",
+    "refcount_restored": 0
+  },
+  {
+    "scenario": "sram_unaligned_odd",
+    "pass_": true,
+    "sram_exec_insns": 816,
+    "rom_row_exec_insns": 0,
+    "sram_table_reads": 27,
+    "events": [
+      "sem_obtain",
+      "sram_enter",
+      "sram_exit",
+      "sem_release"
+    ],
+    "gate_restored": "0x9",
+    "refcount_restored": 0
+  },
+  {
+    "scenario": "sram_nested_refcount",
+    "pass_": true,
+    "sram_exec_insns": 755,
+    "rom_row_exec_insns": 0,
+    "sram_table_reads": 48,
+    "events": [
+      "sem_obtain",
+      "sram_enter",
+      "sram_exit",
+      "sem_release"
+    ],
+    "gate_restored": "0x0",
+    "refcount_restored": 1
+  },
+  {
+    "scenario": "sram_extreme_chroma",
+    "pass_": true,
+    "sram_exec_insns": 2516,
+    "rom_row_exec_insns": 0,
+    "sram_table_reads": 128,
+    "events": [
+      "sem_obtain",
+      "sram_enter",
+      "sram_exit",
+      "sem_release"
+    ],
+    "gate_restored": "0x9",
+    "refcount_restored": 0
+  },
+  {
+    "scenario": "fallback_sem_busy",
+    "pass_": true,
+    "sram_exec_insns": 0,
+    "rom_row_exec_insns": 729,
+    "sram_table_reads": 0,
+    "events": [
+      "sem_obtain"
+    ],
+    "gate_restored": "0x9",
+    "refcount_restored": 0
+  },
+  {
+    "scenario": "fallback_sem_null",
+    "pass_": true,
+    "sram_exec_insns": 0,
+    "rom_row_exec_insns": 739,
+    "sram_table_reads": 0,
+    "events": [],
+    "gate_restored": "0x9",
+    "refcount_restored": 0
+  },
+  {
+    "scenario": "mode_not_tando",
+    "pass_": true,
+    "sram_exec_insns": 0,
+    "rom_row_exec_insns": 0,
+    "sram_table_reads": 0,
+    "events": [],
+    "gate_restored": "0x9",
+    "refcount_restored": 0
+  },
+  {
+    "scenario": "zero_width",
+    "pass_": true,
+    "sram_exec_insns": 0,
+    "rom_row_exec_insns": 0,
+    "sram_table_reads": 0,
+    "events": [],
+    "gate_restored": "0x9",
+    "refcount_restored": 0
+  }
+]

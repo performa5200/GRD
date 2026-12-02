@@ -1,0 +1,24 @@
+{
+  "status": "OFFLINE_SRAM_TILE_VERIFIED_NOT_CARD_WRITTEN",
+  "file": "qrflect3.TANDO-SRAM-TILE-r1.SNAP-r3.TRIAL.bin",
+  "sha256": "6865aad44f2bc331b6dd7d91fa8e502954b79b807e2ec9d2254df229965db4c0",
+  "checksum": "3455d5b6",
+  "size_bytes": 2202472,
+  "base_sha256": "eaeec26b1b65dcbc4c2e41ef25ddce27e651b8e20fdcf031206dfcf4c6f7bfd2",
+  "sram_plane_va": "0x1df4ac",
+  "sram_plane_bytes": 220,
+  "free_cave_bytes": 204,
+  "sram_layout": {
+    "table": "0x12200000..0x12200200 (512B)",
+    "row_core": "0x12200200..0x12200444 (580B)",
+    "y_tile": "0x12200500..0x12200b60 (1632B)",
+    "c_tile": "0x12200c00..0x12201260 (1632B)",
+    "margin_below_slot1_extaf": "672B (0x12201260..0x12201500)"
+  },
+  "changed_bytes": 207,
+  "limits": [
+    "Unicorn verifies bit-exact color, zero SDRAM accesses inside row_core, semaphore/gate pairing, and fallback.",
+    "Real camera SDRAM burst speedup and shutter-to-ready time require on-device testing.",
+    "No SD card write performed."
+  ]
+}

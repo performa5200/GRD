@@ -1,0 +1,119 @@
+[
+  {
+    "scenario": "tile_master_3264x2",
+    "pass_": true,
+    "sram_exec_insns": 46296,
+    "rom_row_exec_insns": 0,
+    "sdram_access_during_row_core": 0,
+    "events": [
+      "sem_obtain",
+      "sram_enter",
+      "sram_exit",
+      "sem_release"
+    ],
+    "gate_restored": "0x9",
+    "refcount_restored": 0
+  },
+  {
+    "scenario": "tile_non_mult_1650x2",
+    "pass_": true,
+    "sram_exec_insns": 23805,
+    "rom_row_exec_insns": 0,
+    "sdram_access_during_row_core": 0,
+    "events": [
+      "sem_obtain",
+      "sram_enter",
+      "sram_exit",
+      "sem_release"
+    ],
+    "gate_restored": "0x9",
+    "refcount_restored": 0
+  },
+  {
+    "scenario": "tile_unaligned_odd",
+    "pass_": true,
+    "sram_exec_insns": 510,
+    "rom_row_exec_insns": 0,
+    "sdram_access_during_row_core": 0,
+    "events": [
+      "sem_obtain",
+      "sram_enter",
+      "sram_exit",
+      "sem_release"
+    ],
+    "gate_restored": "0x9",
+    "refcount_restored": 0
+  },
+  {
+    "scenario": "tile_nested_refcount",
+    "pass_": true,
+    "sram_exec_insns": 1396,
+    "rom_row_exec_insns": 0,
+    "sdram_access_during_row_core": 0,
+    "events": [
+      "sem_obtain",
+      "sram_enter",
+      "sram_exit",
+      "sem_release"
+    ],
+    "gate_restored": "0x0",
+    "refcount_restored": 1
+  },
+  {
+    "scenario": "tile_extreme_chroma",
+    "pass_": true,
+    "sram_exec_insns": 2474,
+    "rom_row_exec_insns": 0,
+    "sdram_access_during_row_core": 0,
+    "events": [
+      "sem_obtain",
+      "sram_enter",
+      "sram_exit",
+      "sem_release"
+    ],
+    "gate_restored": "0x9",
+    "refcount_restored": 0
+  },
+  {
+    "scenario": "fallback_sem_busy",
+    "pass_": true,
+    "sram_exec_insns": 0,
+    "rom_row_exec_insns": 943,
+    "sdram_access_during_row_core": 0,
+    "events": [
+      "sem_obtain"
+    ],
+    "gate_restored": "0x9",
+    "refcount_restored": 0
+  },
+  {
+    "scenario": "fallback_sem_null",
+    "pass_": true,
+    "sram_exec_insns": 0,
+    "rom_row_exec_insns": 905,
+    "sdram_access_during_row_core": 0,
+    "events": [],
+    "gate_restored": "0x9",
+    "refcount_restored": 0
+  },
+  {
+    "scenario": "mode_not_tando",
+    "pass_": true,
+    "sram_exec_insns": 0,
+    "rom_row_exec_insns": 0,
+    "sdram_access_during_row_core": 0,
+    "events": [],
+    "gate_restored": "0x9",
+    "refcount_restored": 0
+  },
+  {
+    "scenario": "zero_width",
+    "pass_": true,
+    "sram_exec_insns": 0,
+    "rom_row_exec_insns": 0,
+    "sdram_access_during_row_core": 0,
+    "events": [],
+    "gate_restored": "0x9",
+    "refcount_restored": 0
+  }
+]

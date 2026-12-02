@@ -1,0 +1,8 @@
+{
+  "status": "PASS_DIFF_SCOPE",
+  "baseline_sha256": "eaeec26b1b65dcbc4c2e41ef25ddce27e651b8e20fdcf031206dfcf4c6f7bfd2",
+  "candidate_sha256": "e6e68b07af6d0deecf456f27355bf7da15905495c30030f0846519d6b83a0db8",
+  "changed_bytes": 132,
+  "allowed": "master_adapter single BL (4B), cave tail plane_loop_sram, payload checksum (4B)",
+  "unchanged": "table, row_core, plane_loop (ROM fallback), thumbnails, SNAP R3, labels, shutdown artwork, all original Ricoh code"
+}

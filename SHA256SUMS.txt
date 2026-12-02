@@ -1,0 +1,2 @@
+e6e68b07af6d0deecf456f27355bf7da15905495c30030f0846519d6b83a0db8  firmware-for-sd/qrflect3
+1dd1a9d9cb2d5a8386b059722c01ac025f10dbe5f507c7cdb9f5d486f9c21c3f  firmware-for-sd/qrflect7

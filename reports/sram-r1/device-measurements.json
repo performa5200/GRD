@@ -1,0 +1,57 @@
+{
+  "firmware": "qrflect3.TANDO-SRAM-r1.SNAP-r3.TRIAL.bin",
+  "firmware_sha256": "e6e68b07af6d0deecf456f27355bf7da15905495c30030f0846519d6b83a0db8",
+  "user_report": "Stability normal, color unchanged, 5 LED flashes before ready to shoot (still background caching), 4-5 photos taken",
+  "photos": [
+    {
+      "photo": "F:\\DCIM\\125RICOH\\R0030070.JPG",
+      "raw_word": "07020027",
+      "stage_counter": 7,
+      "later_adjustment_counter": 2,
+      "quantizer": 39,
+      "limits": "Counters include thinout stages; not full-image pass counts or duration.",
+      "size_bytes": 3312275,
+      "sha256": "093d0d6caa63a4d0694e1a94b08fde06f909a92cc40884c849fb1998dc11f7f1"
+    },
+    {
+      "photo": "F:\\DCIM\\125RICOH\\R0030071.JPG",
+      "raw_word": "0500001d",
+      "stage_counter": 5,
+      "later_adjustment_counter": 0,
+      "quantizer": 29,
+      "limits": "Counters include thinout stages; not full-image pass counts or duration.",
+      "size_bytes": 3199113,
+      "sha256": "38d6d2cbeddfb28d6a74b6a201cc163806259217f1db172ce134049a879de5e8"
+    },
+    {
+      "photo": "F:\\DCIM\\125RICOH\\R0030072.JPG",
+      "raw_word": "0601001a",
+      "stage_counter": 6,
+      "later_adjustment_counter": 1,
+      "quantizer": 26,
+      "limits": "Counters include thinout stages; not full-image pass counts or duration.",
+      "size_bytes": 3063696,
+      "sha256": "95c0f600d58bc68e83bb47f4212a8531f83cc8d6019e6c2d241b9227ab2b2497"
+    },
+    {
+      "photo": "F:\\DCIM\\125RICOH\\R0030073.JPG",
+      "raw_word": "05000020",
+      "stage_counter": 5,
+      "later_adjustment_counter": 0,
+      "quantizer": 32,
+      "limits": "Counters include thinout stages; not full-image pass counts or duration.",
+      "size_bytes": 2735462,
+      "sha256": "8475f8568f1f2486ce489e2032ec34c12e29ee3246259c41ea8d40791cd58c09"
+    },
+    {
+      "photo": "F:\\DCIM\\125RICOH\\R0030074.JPG",
+      "raw_word": "00000020",
+      "stage_counter": 0,
+      "later_adjustment_counter": 0,
+      "quantizer": 32,
+      "limits": "Counters include thinout stages; not full-image pass counts or duration.",
+      "size_bytes": 2984227,
+      "sha256": "85846dfb07b9ed0b2954bc2662a30bfe47b9b99ee406188101f05ea86ebdb75d"
+    }
+  ]
+}

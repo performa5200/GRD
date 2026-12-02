@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Official 2.40 original",
+    "accepted": true,
+    "expected": true,
+    "pass_": true,
+    "bytes_read": 2202472,
+    "elapsed_s": 4.57
+  },
+  {
+    "name": "qrflect3.TANDO-SRAM-r1.SNAP-r3.TRIAL.bin",
+    "accepted": true,
+    "expected": true,
+    "pass_": true,
+    "bytes_read": 2202472,
+    "elapsed_s": 4.634
+  },
+  {
+    "name": "Last byte corrupted",
+    "accepted": false,
+    "expected": false,
+    "pass_": true,
+    "bytes_read": 2202472,
+    "elapsed_s": 4.643
+  },
+  {
+    "name": "Header marker corrupted",
+    "accepted": false,
+    "expected": false,
+    "pass_": true,
+    "bytes_read": 512,
+    "elapsed_s": 0.012
+  },
+  {
+    "name": "Truncated by 1 byte",
+    "accepted": false,
+    "expected": false,
+    "pass_": true,
+    "bytes_read": 512,
+    "elapsed_s": 0.027
+  },
+  {
+    "name": "Min compat > 2.40",
+    "accepted": false,
+    "expected": false,
+    "pass_": true,
+    "bytes_read": 512,
+    "elapsed_s": 0.027
+  },
+  {
+    "name": "Max compat < 2.40",
+    "accepted": false,
+    "expected": false,
+    "pass_": true,
+    "bytes_read": 512,
+    "elapsed_s": 0.02
+  }
+]

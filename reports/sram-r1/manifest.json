@@ -1,0 +1,18 @@
+{
+  "status": "OFFLINE_SRAM_TRIAL_VERIFIED_NOT_CARD_WRITTEN",
+  "file": "qrflect3.TANDO-SRAM-r1.SNAP-r3.TRIAL.bin",
+  "sha256": "e6e68b07af6d0deecf456f27355bf7da15905495c30030f0846519d6b83a0db8",
+  "checksum": "3455566b",
+  "size_bytes": 2202472,
+  "base_sha256": "eaeec26b1b65dcbc4c2e41ef25ddce27e651b8e20fdcf031206dfcf4c6f7bfd2",
+  "sram_plane_va": "0x1df4ac",
+  "sram_plane_bytes": 140,
+  "free_cave_bytes": 284,
+  "sram_target": "0x12200000..0x12200444",
+  "changed_bytes": 132,
+  "limits": [
+    "Unicorn ARM926 compatibility emulation verifies instruction logic, color equivalence, semaphore/gate pairing, and fallback.",
+    "Real camera SRAM wait-state speedup, DMA/interrupt overlap, and shutter-to-ready wall-clock time require controlled on-device measurement.",
+    "No SD card write performed."
+  ]
+}

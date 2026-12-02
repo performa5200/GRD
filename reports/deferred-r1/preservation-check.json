@@ -1,0 +1,8 @@
+{
+  "status": "PASS_DIFF_SCOPE",
+  "baseline_sha256": "b6771fb5a3998b868ba69b7cc38b857236fd418fed424f9dde11e1c8ccc4e4f8",
+  "candidate_sha256": "eaeec26b1b65dcbc4c2e41ef25ddce27e651b8e20fdcf031206dfcf4c6f7bfd2",
+  "changed_bytes": 895,
+  "allowed": "2048-byte grading cave, three existing hook sites, checksum",
+  "unchanged": "accepted coefficient table and every byte outside allowed regions; SNAP, names, shutdown artwork retained"
+}

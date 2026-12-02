@@ -1,0 +1,47 @@
+{
+  "firmware": "qrflect3.TANDO-SRAM-TILE-r1.SNAP-r3.TRIAL.bin",
+  "firmware_sha256": "6865aad44f2bc331b6dd7d91fa8e502954b79b807e2ec9d2254df229965db4c0",
+  "user_report": "6 LED flashes, stability and color unchanged",
+  "photos": [
+    {
+      "photo": "F:\\DCIM\\125RICOH\\R0030075.JPG",
+      "raw_word": "03000053",
+      "stage_counter": 3,
+      "later_adjustment_counter": 0,
+      "quantizer": 83,
+      "limits": "Counters include thinout stages; not full-image pass counts or duration.",
+      "size_bytes": 2762780,
+      "sha256": "52b1d54ed9baae5f3d3466392df9b3700a9d38d1ffa30599a8d6f472a0fbe55c"
+    },
+    {
+      "photo": "F:\\DCIM\\125RICOH\\R0030076.JPG",
+      "raw_word": "0500003e",
+      "stage_counter": 5,
+      "later_adjustment_counter": 0,
+      "quantizer": 62,
+      "limits": "Counters include thinout stages; not full-image pass counts or duration.",
+      "size_bytes": 2650791,
+      "sha256": "b2ffb0b9d1651529f9b3e3cba306b77762702207ab7cab91037d91abc51905ca"
+    },
+    {
+      "photo": "F:\\DCIM\\125RICOH\\R0030077.JPG",
+      "raw_word": "0500002d",
+      "stage_counter": 5,
+      "later_adjustment_counter": 0,
+      "quantizer": 45,
+      "limits": "Counters include thinout stages; not full-image pass counts or duration.",
+      "size_bytes": 2971268,
+      "sha256": "01b66774e26df09a26924a6d7378d0d9b8dafd0c72b0a62054b71886eccbc7f3"
+    },
+    {
+      "photo": "F:\\DCIM\\125RICOH\\R0030078.JPG",
+      "raw_word": "05000038",
+      "stage_counter": 5,
+      "later_adjustment_counter": 0,
+      "quantizer": 56,
+      "limits": "Counters include thinout stages; not full-image pass counts or duration.",
+      "size_bytes": 2767401,
+      "sha256": "f6c5e8d023a78ad8e439e5370fab6d06bb8116981d14fe8b91cf0022da53b050"
+    }
+  ]
+}

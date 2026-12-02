@@ -1,0 +1,13 @@
+{
+  "status": "CARD_READBACK_VERIFIED_NOT_CAMERA_FLASHED",
+  "timestamp": "2026-12-02T23:34:36",
+  "target": "F:\\qrflect3",
+  "source_file": "C:\\Users\\user\\Videos\\REA\\gr240-analysis\\candidate-tando-sram-r1\\qrflect3.TANDO-SRAM-r1.SNAP-r3.TRIAL.bin",
+  "source_sha256": "e6e68b07af6d0deecf456f27355bf7da15905495c30030f0846519d6b83a0db8",
+  "previous_qrflect3_sha256": "eaeec26b1b65dcbc4c2e41ef25ddce27e651b8e20fdcf031206dfcf4c6f7bfd2",
+  "readback_qrflect3_sha256": "e6e68b07af6d0deecf456f27355bf7da15905495c30030f0846519d6b83a0db8",
+  "readback_qrflect3_bytes": 2202472,
+  "qrflect7_sha256": "1dd1a9d9cb2d5a8386b059722c01ac025f10dbe5f507c7cdb9f5d486f9c21c3f",
+  "qrflect7_unchanged": true,
+  "backup_dir": "C:\\Users\\user\\Videos\\REA\\gr240-analysis\\candidate-tando-sram-r1\\card-backup-20261202-233435"
+}

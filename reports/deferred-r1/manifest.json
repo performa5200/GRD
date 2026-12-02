@@ -1,0 +1,75 @@
+{
+  "status": "OFFLINE_SPEED_TRIAL_VERIFIED_NOT_CAMERA_TESTED",
+  "sha256": "eaeec26b1b65dcbc4c2e41ef25ddce27e651b8e20fdcf031206dfcf4c6f7bfd2",
+  "base_sha256": "d4a9ed90041728b90cfbe9b5bb34bbb2ee2e18bf3242b18028df868babcc3484",
+  "sections": [
+    {
+      "name": "table",
+      "address": "0x1dee54",
+      "bytes": 512,
+      "sha256": "e8873c732830811ec3d58123d7cb484dd29a9bee354de841a8abaf41e09843fa"
+    },
+    {
+      "name": "row_core",
+      "address": "0x1df054",
+      "bytes": 580,
+      "sha256": "632b40a1104d32e6b841dfa99bd7889f8877f18edee6550540634281500a84c1"
+    },
+    {
+      "name": "plane_guard",
+      "address": "0x1df298",
+      "bytes": 74,
+      "sha256": "61fb2d544ba8ddcfd7d2c954db867e486b9c8f4cecf1597a486408b93a6e3b44"
+    },
+    {
+      "name": "capture_gate",
+      "address": "0x1df2e4",
+      "bytes": 88,
+      "sha256": "9e9bda9b47639b0aa0f0ad5761a21f6c944e5bd49b78cae381a4c283e894704b"
+    },
+    {
+      "name": "plane_loop",
+      "address": "0x1df33c",
+      "bytes": 54,
+      "sha256": "d02a5d52c408d6ab75ec89a9b0cb6273552b1f3e09277f39fe218580ffdfe229"
+    },
+    {
+      "name": "qvga_adapter",
+      "address": "0x1df374",
+      "bytes": 68,
+      "sha256": "00d714a617f93619d5992e32fe14e33f412663e0436f6e8498d6ad2487cd146d"
+    },
+    {
+      "name": "thumb_adapter",
+      "address": "0x1df3b8",
+      "bytes": 68,
+      "sha256": "c510878520ccfe83374b1f7e03589e586d67bcecad5282b778ad4087bba6a416"
+    },
+    {
+      "name": "master_adapter",
+      "address": "0x1df3fc",
+      "bytes": 68,
+      "sha256": "ddb357e495e1c8e680abcd5b9de12609c88653281473e85921e5535e109106a9"
+    },
+    {
+      "name": "thumbnail_batch",
+      "address": "0x1df440",
+      "bytes": 50,
+      "sha256": "ce9950ea86eeed57c7d236aac34a51332e9c3da5d42df9be584713e1917524a1"
+    },
+    {
+      "name": "thumbnail_success_hook",
+      "address": "0x1df474",
+      "bytes": 26,
+      "sha256": "54f22c8d707d6c0e0ecf95c6d045df3f832954c375e9589b19edd75a4af12299"
+    },
+    {
+      "name": "master_success_hook",
+      "address": "0x1df490",
+      "bytes": 26,
+      "sha256": "377ba4a97df9774784609d2f3895fb1d9ba34b40d5e147ee9db275144e8cd40e"
+    }
+  ],
+  "free_bytes": 426,
+  "diagnostics_removed": true
+}
